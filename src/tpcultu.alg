@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Algo>
-    <description texte="" courant="a PREND_LA_VALEUR floor(0.5+random())"/>
+    <description texte="" courant="AFFICHER &quot;pile&quot;"/>
     <extension extnom="inactif"/>
     <fonction fctcode="" fctetat="inactif"/>
     <F2 F2etat="inactif" F2lignes="" F2defaut="" F2para=""/>
@@ -20,6 +20,11 @@
             <item algoitem="AFFICHER i" code="3#i#0#pasliste"/>
             <item algoitem="AFFICHER &quot; lancé&quot;" code="4# lancé#0"/>
             <item algoitem="a PREND_LA_VALEUR floor(0.5+random())" code="5#a#floor(0.5+random())#pasliste"/>
+            <item algoitem="SI (a==0) ALORS" code="6#a==0">
+                <item algoitem="DEBUT_SI" code="7#debutsi"/>
+                <item algoitem="AFFICHER &quot;pile&quot;" code="4#pile#0"/>
+                <item algoitem="FIN_SI" code="8#finsi"/>
+            </item>
             <item algoitem="FIN_POUR" code="14#finpour"/>
         </item>
     </item>
